@@ -1,0 +1,27 @@
+{
+  "lookback": 24,
+  "numeric_variables": [
+    "PM2.5",
+    "PM10",
+    "SO2",
+    "NO2",
+    "CO",
+    "O3",
+    "TEMP",
+    "PRES",
+    "DEWP",
+    "RAIN",
+    "WSPM"
+  ],
+  "cat_variables": [
+    "wd"
+  ],
+  "target": "PM2.5",
+  "seed": 42,
+  "best_hyperparameters": {
+    "lstm_units": 32,
+    "dropout": 0.2,
+    "gru_units": 16,
+    "learning_rate": 0.001
+  }
+}

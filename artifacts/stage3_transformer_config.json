@@ -1,0 +1,12 @@
+{
+  "lookback": 24,
+  "seed": 42,
+  "best_hyperparameters": {
+    "d_model": 64,
+    "num_blocks": 1,
+    "dropout": 0.1,
+    "learning_rate": 0.0003
+  },
+  "hpo_trials": 8,
+  "hpo_time_sec": 757.4
+}
